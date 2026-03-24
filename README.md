@@ -1,14 +1,110 @@
-# OCR-Python
-This is the CODE by RItesh Kumar Maurya for [this video](https://youtu.be/fn7A50rBtD0) on Youtube.
+# 📄 OCR Python Project
 
+This project is a simple Optical Character Recognition (OCR) application built using Python. It extracts text from images using Tesseract OCR.
 
-**Introduction:**
-The aim of this Repository is to be able to recognise text from an image file using the Tesseract Library in the Python Programming Language.
+---
 
-Tesseract is an Open Source library for Optical Character recognition(OCR). We will be using PyTesseract to print the recognized text given an input image of any of the following formats : jpeg, png, gif, bmp, tiff, and others.
+## 🚀 Features
 
+* Extract text from images
+* Supports multiple image formats (JPG, PNG)
+* Fast and efficient processing
+* Easy to use
 
-**SETUP:**
-Every detailed Step by Step process is given in the Python NoteBook and explained in [this video](https://youtu.be/fn7A50rBtD0).
+---
 
-HOPE this Repository helped you guys. Please do STAR and FORK the repository and don't forget to follow me on [GitHub](https://github.com/MauryaRitesh) as well as on [YouTube](https://www.youtube.com/RiteshKumarMaurya).
+## 🛠️ Technologies Used
+
+* Python
+* OpenCV
+* pytesseract
+* Pillow
+
+---
+
+## 📂 Project Structure
+
+```
+OCR-Python-master/
+│── main.py
+│── requirements.txt
+│── images/
+│── output/
+│── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+```
+git clone https://github.com/your-username/your-repo-name.git
+```
+
+2. Navigate to project folder:
+
+```
+cd OCR-Python-master
+```
+
+3. Install dependencies:
+
+```
+pip install -r requirements.txt
+```
+
+4. Install Tesseract OCR:
+
+* Download and install Tesseract
+* Add it to system PATH
+
+---
+
+## ▶️ Usage
+
+Run the project:
+
+```
+python main.py
+```
+
+---
+
+## 📸 Example
+
+Input Image → Process → Extracted Text Output
+
+---
+
+## ❗ Important Notes
+
+* Make sure Tesseract OCR is installed
+* Set correct path if needed:
+
+```
+pytesseract.pytesseract.tesseract_cmd = r'path_to_tesseract'
+```
+
+---
+
+## 📌 Future Improvements
+
+* GUI interface
+* PDF OCR support
+* Accuracy improvements
+
+---
+
+## 👨‍💻 Author
+
+**Riyalal Tarole**
+
+---
+
+## ⭐ Contribute
+
+Feel free to fork and contribute to this project!
+
+---
